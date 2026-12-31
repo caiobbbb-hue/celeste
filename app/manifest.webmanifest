@@ -1,0 +1,14 @@
+{
+  "name": "Celeste · Meu Retrato",
+  "short_name": "Celeste",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f1f8",
+  "theme_color": "#4a2a86",
+  "icons": [
+    { "src": "img/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
